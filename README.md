@@ -4,13 +4,13 @@
 
 A camera-driven virtual makeup and creative face-painting studio built around a dynamic facial mesh, a shared UV texture space and a custom CPU software rasterizer. Developed first as a Python prototype and then ported to a standalone browser application, it combines computer vision, computer graphics and interactive material editing without requiring a dedicated GPU renderer or a compute server.
 
-[**Launch the live demo**](https://lidusnorlax.github.io/real-time-3d-makeup/) · [Author's portfolio](https://lidusnorlax.github.io/)
+[**Launch the live demo**](https://lidusnorlax.github.io/Realtime-AR-makeup/) · [Author's portfolio](https://lidusnorlax.github.io/)
 
 > Allow camera access to use the live preview. Camera processing and rendering run locally; the browser may download the MediaPipe SDK, model and canonical mesh from external hosts.
 
 <!-- DEMO MEDIA: Upload your actual recordings to the paths below, then uncomment the corresponding lines. GIFs are optional; use short, compressed clips. -->
 <!-- ![Dynamic UV mapping](media/uv-mapping.gif) -->
-[Bidirectional painting](media/face-painting.gif)
+[Bidirectional painting] (media/face-painting.gif)
 <!-- ![Material and layer editing](media/material-layers.gif) -->
 
 ## Engineering highlights
