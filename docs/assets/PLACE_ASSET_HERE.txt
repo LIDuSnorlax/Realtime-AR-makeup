@@ -1,0 +1,1 @@
+Copy your existing assets/canonical_face_model.obj here. If absent, the prototype attempts to fetch the canonical model from the official MediaPipe GitHub repository. Model and SDK are fetched from external hosts. No video frames are uploaded by this application.
