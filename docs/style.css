@@ -6,3 +6,6 @@
 .footer-links a:hover{text-decoration:underline;color:#eee}
 .footer-links a:focus-visible{outline:2px solid #c7afea;outline-offset:4px;border-radius:2px}
 @media(max-width:600px){.footer-links{flex-basis:100%;padding-top:4px}}
+
+.footer-links a{display:inline-flex;align-items:center;gap:6px}
+.footer-links svg{flex:none;display:block}
